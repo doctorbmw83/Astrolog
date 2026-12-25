@@ -1,0 +1,170 @@
+/* ===== Страницы услуг ===== */
+
+.page-hero {
+	padding: 150px 0 50px;
+	text-align: center;
+}
+
+.page-hero__label {
+	margin-bottom: 16px;
+
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-size: 13px;
+	line-height: 160%;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--text-muted);
+}
+
+.page-hero__title {
+	margin: 0 auto 24px;
+	max-width: 900px;
+
+	font-family: var(--font-family);
+	font-weight: 300;
+	font-size: clamp(40px, 7vw, 88px);
+	line-height: 110%;
+	color: var(--text-default);
+}
+
+.page-hero__title span {
+	font-family: 'Gambetta', sans-serif;
+	font-style: italic;
+}
+
+.page-hero__lead {
+	margin: 0 auto;
+	max-width: 640px;
+
+	font-size: 18px;
+	line-height: 180%;
+	color: var(--text-muted);
+}
+
+.page-section {
+	padding: 40px 0;
+}
+
+.page-section__title {
+	margin-bottom: 20px;
+
+	font-family: var(--font-family);
+	font-weight: 300;
+	font-size: 32px;
+	line-height: 130%;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--text-default);
+}
+
+.page-text {
+	max-width: 820px;
+	margin-bottom: 16px;
+
+	font-size: 17px;
+	line-height: 180%;
+	color: var(--text-muted);
+}
+
+.page-list {
+	display: grid;
+	gap: 14px;
+	max-width: 820px;
+	margin: 24px 0;
+}
+
+.page-list-item {
+	position: relative;
+	padding-left: 24px;
+
+	font-size: 17px;
+	line-height: 170%;
+	color: var(--text-default);
+}
+
+.page-list-item::before {
+	content: '';
+
+	position: absolute;
+	left: 0;
+	top: 11px;
+
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+
+	background-color: var(--text-default);
+}
+
+.page-list-item span {
+	color: var(--text-muted);
+}
+
+.price-card {
+	max-width: 520px;
+	margin: 40px auto;
+	padding: 48px 32px;
+	border: 1px solid var(--border-default);
+	border-radius: 2px;
+	text-align: center;
+
+	backdrop-filter: blur(30px);
+	background: var(--background-muted);
+}
+
+.price-card__label {
+	margin-bottom: 12px;
+
+	font-size: 13px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--text-muted);
+}
+
+.price-card__amount {
+	margin-bottom: 8px;
+
+	font-family: var(--font-family);
+	font-weight: 300;
+	font-size: 56px;
+	line-height: 110%;
+	color: var(--text-default);
+}
+
+.price-card__note {
+	margin-bottom: 28px;
+
+	font-size: 16px;
+	line-height: 170%;
+	color: var(--text-muted);
+}
+
+.page-back {
+	display: inline-flex;
+	align-items: center;
+	column-gap: 10px;
+	margin-top: 40px;
+
+	font-size: 15px;
+	color: var(--text-muted);
+	transition: color 0.3s ease;
+}
+
+.page-back:hover {
+	color: var(--text-default);
+}
+
+@media (max-width: 767px) {
+	.page-hero {
+		padding-top: 120px;
+	}
+
+	.page-section__title {
+		font-size: 24px;
+	}
+
+	.price-card__amount {
+		font-size: 44px;
+	}
+}
